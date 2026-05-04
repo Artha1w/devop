@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #007bff;
+    color: white;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#upload-area {
+    border: 2px dashed #007bff;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #e9ecef;
+    transition: background-color 0.3s;
+}
+
+#upload-area:hover {
+    background-color: #d1ecf1;
+}
+
+#file-input {
+    display: none;
+}
+
+label {
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#collage-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 400px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background-color: white;
+}
+
+.collage-image {
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    cursor: move;
+    border: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.collage-image:hover {
+    border-color: #007bff;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #c82333;
+}
